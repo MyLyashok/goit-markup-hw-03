@@ -147,7 +147,7 @@ img {
 .feature-calc {
     width: calc((100% - 72px) / 4);
 }
-.conteiner-features {
+.container {
     padding: 120px 0;
 }
 .visually-hidden {

@@ -274,8 +274,9 @@ img {
         line-height: 1.2;
         letter-spacing: 0.02em;
         color: #2e2f42;
-        margin-top: 32px;
-        margin-left: 16px;
+        padding-top: 32px;
+       padding-left:  16px;
+        margin-bottom: 8px;
 }
  .portfolio-work {
     font-weight: 400;
